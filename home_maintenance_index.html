@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Maintenance Experts</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f8fa; color: #333; }
+    header { background: #1e90ff; color: #fff; padding: 40px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5em; }
+    header p { margin-top: 10px; font-size: 1.2em; }
+    .container { max-width: 960px; margin: 0 auto; padding: 20px; }
+    section { margin-bottom: 40px; }
+    h2 { color: #1e90ff; margin-bottom: 20px; }
+    .services, .packages { display: flex; flex-wrap: wrap; gap: 20px; }
+    .service-item, .package-item { flex: 1; min-width: 220px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    .service-item h3, .package-item h3 { margin-top: 0; color: #1e90ff; }
+    form { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    form label { display: block; margin-top: 15px; color: #555; }
+    form input[type="text"], form input[type="email"], form input[type="tel"], form input[type="date"], form input[type="time"], form textarea, form select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+    form textarea { height: 80px; resize: vertical; }
+    .form-row { display: flex; gap: 20px; }
+    .form-row div { flex: 1; }
+    .submit-btn { display: block; width: 100%; background: #1e90ff; color: #fff; padding: 12px; margin-top: 20px; border: none; border-radius: 4px; font-size: 1em; cursor: pointer; }
+    .submit-btn:hover { background: #0d6efd; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Home Maintenance Experts</h1>
+    <p>Bringing shine and health back to your home</p>
+  </header>
+  <div class="container">
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="service-item">
+          <h3>Exterior Cleaning</h3>
+          <p>Power washing to remove dirt, mold and grime from siding, driveways and sidewalks.</p>
+        </div>
+        <div class="service-item">
+          <h3>Window Washing</h3>
+          <p>Streak‑free window cleaning and screen care to let the sunlight in.</p>
+        </div>
+        <div class="service-item">
+          <h3>Gutter Maintenance</h3>
+          <p>Cleaning and inspection of gutters to ensure proper drainage and prevent damage.</p>
+        </div>
+        <div class="service-item">
+          <h3>Deck & Patio</h3>
+          <p>Restoration and sealing for decks and patios to prolong their life and appearance.</p>
+        </div>
+        <div class="service-item">
+          <h3>Seasonal Inspections</h3>
+          <p>Comprehensive home inspections to keep your property safe and well maintained all year.</p>
+        </div>
+      </div>
+    </section>
+    <section id="packages">
+      <h2>Choose Your Plan</h2>
+      <div class="packages">
+        <div class="package-item">
+          <h3>Silver</h3>
+          <p>Annual inspection with basic cleaning services.</p>
+        </div>
+        <div class="package-item">
+          <h3>Gold</h3>
+          <p>Biannual inspections, deep cleaning and priority scheduling.</p>
+        </div>
+        <div class="package-item">
+          <h3>Platinum</h3>
+          <p>Quarterly inspections, full‑service cleaning and emergency calls.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- New section for showcasing videos of our work -->
+    <section id="videos">
+      <h2>See Our Work</h2>
+      <p>Watch examples of how we transform homes and bring back their shine.</p>
+      <!--
+        To add your own videos here, replace the src attribute below with the URL of your video.
+        If your videos are hosted on YouTube or another platform, you can embed them using
+        an <iframe> instead of a <video> tag. For example:
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+      -->
+      <video controls width="100%" style="max-width: 640px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
+        <source src="path-to-your-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+    <section id="booking">
+      <h2>Book Your Service</h2>
+      <!-- Sign‑up form begins -->
+      <!-- Updated to use the owner's email address for form submissions -->
+      <form action="mailto:sportsjt12@gmail.com" method="POST" enctype="text/plain">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="Name" required>
+        <div class="form-row">
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="Email" required>
+          </div>
+          <div>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="Phone" required>
+          </div>
+        </div>
+        <label for="address">Service Address</label>
+        <input type="text" id="address" name="Address" required>
+        <label for="service">Service Needed</label>
+        <select id="service" name="Service" required>
+          <option value="">-- Select a Service --</option>
+          <option value="Exterior Cleaning">Exterior Cleaning</option>
+          <option value="Window Washing">Window Washing</option>
+          <option value="Gutter Maintenance">Gutter Maintenance</option>
+          <option value="Deck & Patio">Deck & Patio</option>
+          <option value="Seasonal Inspection">Seasonal Inspection</option>
+          <option value="Other">Other</option>
+        </select>
+        <label for="plan">Service Plan</label>
+        <select id="plan" name="Plan">
+          <option value="">-- Select a Plan --</option>
+          <option value="Silver">Silver</option>
+          <option value="Gold">Gold</option>
+          <option value="Platinum">Platinum</option>
+        </select>
+        <div class="form-row">
+          <div>
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="Preferred Date">
+          </div>
+          <div>
+            <label for="time">Preferred Time</label>
+            <input type="time" id="time" name="Preferred Time">
+          </div>
+        </div>
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" name="Notes" placeholder="Provide any extra details here (e.g., issue description, entry instructions)"></textarea>
+        <button class="submit-btn" type="submit">Submit Request</button>
+      </form>
+      <!-- Sign‑up form ends -->
+    </section>
+  </div>
+</body>
+</html>
